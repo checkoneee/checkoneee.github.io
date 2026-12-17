@@ -14,7 +14,7 @@ My primary research interests lie in **Multimodal Learning** and **Machine Learn
 
 - **[Dec. 2026]** CheXpercept accepted to ICLR 2027.
 - **[Apr. 2026]** Lunguage accepted to CHIL 2026.
-- **[Mar. 2026]** I started Ph.D. at KAIST AI.
+- **[Mar. 2026]** Started Ph.D. at KAIST AI.
 - **[Feb. 2026]** MIMIC-ILS accepted to CVPR 2026.
 
 {% include_relative _includes/publications.md %}
