@@ -1,4 +1,12 @@
 main:
+  - title: "CheXpercept: A Benchmark for Evaluating Expert-Level Lesion Perception in Chest X-rays"
+    authors: "<strong>Geon Choi</strong>, Hangyul Yoon, Nalee Kim, Jeong Yun Jang, Hyunju Shin, Hyunki Park, Sang Hoon Seo, Edward Choi"
+    conference_short: "ICLR"
+    conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
+    pdf: https://arxiv.org/abs/2606.21020
+    image: ./assets/img/CheXpercept.png
+
+
   - title: "Lunguage: A Benchmark for Structured and Sequential Chest X-ray Interpretation"
     authors: "Jong Hak Moon, <strong>Geon Choi</strong>, Paloma Rabaey, Min Gwan Kim, Hyuk Gi Hong, Jung-Oh Lee, Hangyul Yoon, Eun Woo Doe, Jiyoun Kim, Harshita Sharma, Daniel C. Castro, Javier Alvarez-Valle, Edward Choi"
     conference_short: "CHIL"
@@ -38,11 +46,6 @@ preprints:
     pdf: https://arxiv.org/abs/2609.34513
     image: ./assets/img/XFlow.png
 
-  - title: "CheXpercept: A Benchmark for Evaluating Expert-Level Lesion Perception in Chest X-rays"
-    authors: "<strong>Geon Choi</strong>, Hangyul Yoon, Nalee Kim, Jeong Yun Jang, Hyunju Shin, Hyunki Park, Sang Hoon Seo, Edward Choi"
-    conference_short: "Preprint"
-    conference: "Under Review."
-    pdf: https://arxiv.org/abs/2606.21020
-    image: ./assets/img/CheXpercept.png
+
     
 
