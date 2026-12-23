@@ -4,6 +4,7 @@ main:
     conference_short: "ICLR"
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
     pdf: https://arxiv.org/abs/2606.21020
+    code: https://github.com/checkoneee/CheXpercept
     image: ./assets/img/CheXpercept.png
 
 
